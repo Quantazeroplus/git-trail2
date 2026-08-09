@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sandeep Kumar | Portfolio</title>
+    <style>
+        :root {
+            --primary-color: #2563eb;
+            --text-main: #1f2937;
+            --text-muted: #4b5563;
+            --bg-main: #f9fafb;
+            --bg-card: #ffffff;
+            --border-color: #e5e7eb;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-main);
+            color: var(--text-main);
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: var(--bg-card);
+            padding: 4rem 2rem;
+            text-align: center;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+            color: #111827;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            color: var(--text-muted);
+            margin-bottom: 1rem;
+        }
+
+        .contact-links a {
+            display: inline-block;
+            margin: 0 10px;
+            color: var(--primary-color);
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .contact-links a:hover {
+            text-decoration: underline;
+        }
+
+        main {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        section {
+            margin-bottom: 3rem;
+        }
+
+        h2 {
+            font-size: 1.75rem;
+            border-bottom: 2px solid var(--primary-color);
+            padding-bottom: 0.5rem;
+            margin-bottom: 1.5rem;
+            color: #111827;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .skill-category h3 {
+            font-size: 1.1rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .pill-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+
+        .pill {
+            background-color: #e0e7ff;
+            color: #3730a3;
+            padding: 0.25rem 0.75rem;
+            border-radius: 9999px; /* Pill style */
+            font-size: 0.875rem;
+            font-weight: 500;
+        }
+
+        .project-card, .experience-card {
+            background: var(--bg-card);
+            padding: 1.5rem;
+            border-radius: 8px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+            margin-bottom: 1.5rem;
+            border: 1px solid var(--border-color);
+        }
+
+        .project-card h3, .experience-card h3 {
+            margin-bottom: 0.25rem;
+            color: #111827;
+        }
+
+        .project-subtitle {
+            font-style: italic;
+            color: var(--text-muted);
+            margin-bottom: 1rem;
+            font-size: 0.95rem;
+        }
+
+        ul {
+            margin-left: 1.5rem;
+            color: var(--text-muted);
+        }
+
+        li {
+            margin-bottom: 0.5rem;
+        }
+
+        .status-badge {
+            display: inline-block;
+            background-color: #dcfce7;
+            color: #166534;
+            padding: 0.15rem 0.6rem;
+            border-radius: 9999px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            margin-left: 10px;
+            vertical-align: middle;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                padding: 3rem 1rem;
+            }
+            main {
+                padding: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Sandeep Kumar</h1>
+        <p>B.Tech Student | Software Developer | Cloud & System Architecture</p>
+        <div class="contact-links">
+            <a href="#">LinkedIn</a>
+            <a href="https://gitlab.com/BinaryBard-ops7">GitLab / GitHub</a>
+            <a href="mailto:your.email@example.com">Email</a>
+            <span>Patna, Bihar</span>
+        </div>
+    </header>
+
+    <main>
+        <section id="about">
+            <h2>👨‍💻 About Me</h2>
+            <p>I am a B.Tech student at GEC West Champaran, passionate about building scalable software solutions and exploring advanced technical architectures. My focus spans from mastering core computer science concepts to deploying modern web and cloud technologies. I enjoy bridging the gap between back-end infrastructure and seamless user experiences, whether that involves managing local technical dispatches or designing digital engineering projects.</p>
+        </section>
+
+        <section id="skills">
+            <h2>🛠️ Technical Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Languages</h3>
+                    <div class="pill-container">
+                        <span class="pill">Python</span>
+                        <span class="pill">Java</span>
+                        <span class="pill">C/C++</span>
+                        <span class="pill">HTML/CSS</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Core Concepts</h3>
+                    <div class="pill-container">
+                        <span class="pill">Data Structures & Algorithms</span>
+                        <span class="pill">Operating Systems</span>
+                        <span class="pill">OOP</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Cloud & Infrastructure</h3>
+                    <div class="pill-container">
+                        <span class="pill">AWS</span>
+                        <span class="pill">Linux</span>
+                        <span class="pill">GitLab CI/CD</span>
+                        <span class="pill">Netlify</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Tools & Platforms</h3>
+                    <div class="pill-container">
+                        <span class="pill">Jules AI</span>
+                        <span class="pill">NotebookLM</span>
+                        <span class="pill">Flow Video UI</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects">
+            <h2>🚀 Featured Projects</h2>
+            
+            <div class="project-card">
+                <h3>Campus Gate Entry App</h3>
+                <p class="project-subtitle">A digital gate pass solution designed for institutional security.</p>
+                <ul>
+                    <li>Designed a responsive UI featuring a large-view image and QR code display for quick scanning.</li>
+                    <li>Implemented an automated approval tracking system using a minimal pill-styled badge <span class="status-badge">✔ Approved</span> for clear status visibility.</li>
+                </ul>
+            </div>
+
+            <div class="project-card">
+                <h3>QuantaZeroPlus Web Portfolios</h3>
+                <p class="project-subtitle">A digital service initiative handling web design and engineering requests.</p>
+                <ul>
+                    <li>Developed professional digital portfolios and digital catalogs for clients, including A & A Associates.</li>
+                    <li>Streamlined business website designs and local tech dispatch operations.</li>
+                </ul>
+            </div>
+
+            <div class="project-card">
+                <h3>Abacus Multiverse (Cinematic Generation)</h3>
+                <p class="project-subtitle">An experimental media project leveraging advanced AI filmmaking tools.</p>
+                <ul>
+                    <li>Generated space-themed, futuristic, and terminal-style video clips using Flow AI.</li>
+                    <li>Integrated dark music themes to create an immersive, cinematic experience for tech presentations.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="experience">
+            <h2>🏆 Experience & Extracurriculars</h2>
+            
+            <div class="experience-card">
+                <h3>Organizer & Facilitator | Abacus Coding Club</h3>
+                <ul>
+                    <li>Organized and led technical events, including hands-on Git and GitHub workshops for students.</li>
+                    <li>Managed community gatherings and solo registrations to foster a local developer culture at GEC West Champaran.</li>
+                </ul>
+            </div>
+
+            <div class="experience-card">
+                <h3>Hackathon Competitor</h3>
+                <ul>
+                    <li><strong>Bharatiya Antariksh Hackathon 2025:</strong> Submitted an integrated data monitoring solution.</li>
+                    <li><strong>HackFest'25 (IIT ISM Dhanbad):</strong> Registered and competed in a 36-hour technical development marathon.</li>
+                </ul>
+            </div>
+
+            <div class="experience-card">
+                <h3>Event Coordinator | GEC West Champaran</h3>
+                <ul>
+                    <li><strong>Cultural Fest:</strong> Managed digital administration and registration tracking for dance and singing events.</li>
+                    <li><strong>Chess Club:</strong> Coordinated a college chess tournament for National Sports Day.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="education">
+            <h2>📚 Education</h2>
+            <div class="experience-card">
+                <h3>Bachelor of Technology (B.Tech)</h3>
+                <p><strong>GEC West Champaran</strong> | Expected Graduation: 2027</p>
+                <ul>
+                    <li><strong>Relevant Coursework:</strong> Software Engineering, Database Management Systems, Cloud Computing.</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Sandeep Kumar. Built for deployment on GitLab Pages.</p>
+    </footer>
+
+</body>
+</html>
